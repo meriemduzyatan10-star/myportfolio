@@ -13,8 +13,10 @@ export const profile = {
     'Second-year Licence student in Business Computing, E-Business track, at ESSECT in Tunis. I am building a solid foundation across software development, web development, databases and data analysis.',
   location: 'Tunis, Tunisia',
   email: 'meriemduzyatan10@gmail.com',
-  photo: '/Portrait_professionnel_en_hijab_rose.png',
-  cvUrl: '/Meriem-Jlassi-CV_(1).pdf',
+  
+photo: `${import.meta.env.BASE_URL}Portrait_professionnel_en_hijab_rose.png`,
+cvUrl: `${import.meta.env.BASE_URL}Meriem-Jlassi-CV_(1).pdf`,
+
   socials: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/meriemjlassi' },
     { label: 'GitHub', href: 'https://github.com/meriemduzyatan10-star' },
@@ -158,7 +160,7 @@ export const projects: Project[] = [
     description:
       'A project currently in progress at ESSECT. The concept, contribution and technical details will be added as the work takes shape.',
     tags: ['Details coming soon'],
-    image: '/WhatsApp_Image_2026-12-10_at_17.41.24.jpeg',
+  image: `${import.meta.env.BASE_URL}WhatsApp_Image_2026-12-10_at_17.41.24.jpeg`,
     visual: 'garden',
   },
 ];
