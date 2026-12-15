@@ -35,7 +35,7 @@ export default function Navbar() {
             {profile.monogram}
           </span>
           <span className="hidden text-sm font-semibold tracking-wide text-white sm:block">
-            meriem<span className="text-fuchsia-300">.jlassi</span>
+            meriem<span className="text-fuchsia-300">.universe</span>
           </span>
         </a>
 

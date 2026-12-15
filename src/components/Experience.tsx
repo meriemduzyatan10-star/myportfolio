@@ -9,9 +9,9 @@ export default function Experience() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <Reveal>
           <SectionHeading
-            eyebrow="Experience & education"
-            title="Building a foundation for digital work."
-            detail="My academic path and first professional experience, presented clearly and accurately."
+            eyebrow="Journey"
+            title="A timeline still in motion."
+            detail="The academic path and first professional experience that are shaping my direction in digital work."
             number="004 / JOURNEY"
           />
         </Reveal>
@@ -57,7 +57,7 @@ export default function Experience() {
                     <h3 className="mt-2 text-lg font-semibold leading-snug text-white">{item.title}</h3>
                     <p className="mt-1 text-sm text-slate-400">{item.institution}</p>
                     {item.detail && <p className="mt-2 text-xs text-slate-500">{item.detail}</p>}
-                    {index === 0 && <a href="#contact" className="group mt-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-fuchsia-200 hover:text-white">Contact <ArrowUpRight size={14} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></a>}
+                    {index === 0 && <a href="#contact" className="group mt-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-fuchsia-200 hover:text-white">Connect <ArrowUpRight size={14} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></a>}
                   </div>
                 ))}
               </div>
