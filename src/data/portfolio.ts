@@ -115,7 +115,7 @@ export const experience = [
   {
     role: 'Observation internship',
     company: 'Banque Zitouna',
-    period: 'July 2025',
+    period: 'July 2026',
     points: [
       'Observed how a bank agency works and how everyday financial operations are processed.',
       'Processed and structured administrative data with Microsoft Office to support operational follow-up.',
