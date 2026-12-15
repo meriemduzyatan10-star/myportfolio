@@ -11,8 +11,8 @@ export default function Skills() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <Reveal>
           <SectionHeading
-            eyebrow="Skill constellation"
-            title="The things I am learning to make useful."
+            eyebrow="Skills & tools"
+            title="Skills I am developing through study and projects."
             detail="No artificial scores — just the real tools, topics and working habits I am developing through my studies and projects."
             number="003 / SKILLS"
           />

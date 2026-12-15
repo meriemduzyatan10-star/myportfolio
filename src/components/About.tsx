@@ -11,7 +11,7 @@ export default function About() {
           <SectionHeading
             eyebrow={about.eyebrow}
             title={about.heading}
-            detail="A grounded profile shaped by a technical curriculum, a first look inside the banking world, and a desire to build useful digital experiences."
+            detail="A clear view of my academic direction, first professional experience, and current areas of interest."
             number="002 / PROFILE"
           />
         </Reveal>
@@ -49,7 +49,7 @@ export default function About() {
 
         <Reveal className="mt-16 border-t border-white/10 pt-8" delay={160}>
           <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-            <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-slate-500">Current academic signals</p>
+            <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-slate-500">Academic focus areas</p>
             <div className="flex flex-wrap gap-2 sm:justify-end">
               {academicFocus.map((focus) => (
                 <span key={focus} className="rounded-full border border-fuchsia-200/15 bg-fuchsia-300/[0.04] px-3 py-1.5 text-xs text-slate-300">{focus}</span>

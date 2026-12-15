@@ -45,8 +45,8 @@ export default function Contact() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <Reveal>
           <SectionHeading
-            eyebrow="Open channel"
-            title="Let’s connect the next point."
+            eyebrow="Contact"
+            title="Let’s talk about an opportunity."
             detail="For an internship conversation, a digital project or simply to exchange ideas, send a message and I will get back to you."
             number="006 / CONTACT"
           />
@@ -70,7 +70,7 @@ export default function Contact() {
                   <div><label htmlFor="name" className="mb-2 block font-mono text-[10px] uppercase tracking-[0.16em] text-slate-500">Name</label><input id="name" name="name" type="text" required placeholder="Your name" className="w-full rounded-xl border border-white/10 bg-[#08070d]/60 px-4 py-3 text-sm text-white placeholder-slate-600 outline-none transition-colors focus:border-fuchsia-200/60 focus:ring-2 focus:ring-fuchsia-300/10" /></div>
                   <div><label htmlFor="email" className="mb-2 block font-mono text-[10px] uppercase tracking-[0.16em] text-slate-500">Email</label><input id="email" name="email" type="email" required placeholder="you@example.com" className="w-full rounded-xl border border-white/10 bg-[#08070d]/60 px-4 py-3 text-sm text-white placeholder-slate-600 outline-none transition-colors focus:border-fuchsia-200/60 focus:ring-2 focus:ring-fuchsia-300/10" /></div>
                 </div>
-                <div className="mt-5"><label htmlFor="message" className="mb-2 block font-mono text-[10px] uppercase tracking-[0.16em] text-slate-500">Message</label><textarea id="message" name="message" required rows={6} placeholder="Tell me what you are working on..." className="w-full resize-y rounded-xl border border-white/10 bg-[#08070d]/60 px-4 py-3 text-sm leading-6 text-white placeholder-slate-600 outline-none transition-colors focus:border-fuchsia-200/60 focus:ring-2 focus:ring-fuchsia-300/10" /></div>
+                <div className="mt-5"><label htmlFor="message" className="mb-2 block font-mono text-[10px] uppercase tracking-[0.16em] text-slate-500">Message</label><textarea id="message" name="message" required rows={6} placeholder="Tell me about your internship or project..." className="w-full resize-y rounded-xl border border-white/10 bg-[#08070d]/60 px-4 py-3 text-sm leading-6 text-white placeholder-slate-600 outline-none transition-colors focus:border-fuchsia-200/60 focus:ring-2 focus:ring-fuchsia-300/10" /></div>
                 {status === 'error' && <p className="mt-5 flex items-center gap-2 rounded-xl border border-red-400/25 bg-red-400/10 px-4 py-3 text-xs text-red-200" role="alert"><AlertCircle size={15} />{errorMessage}</p>}
                 <button type="submit" disabled={status === 'sending'} className="mt-6 inline-flex items-center gap-2 rounded-full bg-fuchsia-300 px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-[#1b0a1d] transition-all hover:bg-fuchsia-200 disabled:cursor-not-allowed disabled:opacity-60">{status === 'sending' ? <><Loader2 size={15} className="animate-spin" /> Sending</> : <><Send size={15} /> Send message</>}</button>
               </form>

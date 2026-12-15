@@ -44,9 +44,9 @@ export default function Projects() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <Reveal>
           <SectionHeading
-            eyebrow="Project nebula"
-            title="Small universes I have started to build."
-            detail="Academic work, a real first project space, and an honest look at what is still taking shape."
+            eyebrow="Selected projects"
+            title="Academic work with practical intent."
+            detail="A focused selection of academic work and a project currently in progress."
             number="005 / PROJECTS"
           />
         </Reveal>

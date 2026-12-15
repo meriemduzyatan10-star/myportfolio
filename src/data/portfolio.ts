@@ -8,7 +8,7 @@ export const profile = {
   monogram: 'MJ',
   role: 'Business Computing student',
   track: 'E-Business track · ESSECT, Tunis',
-  tagline: 'Where business thinking meets digital possibility.',
+  tagline: 'Business, technology and data in practice.',
   intro:
     'Second-year Licence student in Business Computing, E-Business track, at ESSECT in Tunis. I am building a solid foundation across software development, web development, databases and data analysis.',
   location: 'Tunis, Tunisia',
@@ -24,7 +24,7 @@ cvUrl: `${import.meta.env.BASE_URL}Meriem-Jlassi-CV_(1).pdf`,
 };
 
 export const about = {
-  eyebrow: 'Profile signal',
+  eyebrow: 'About me',
   heading: 'A curious builder at the intersection of business and technology.',
   paragraphs: [
     'I am currently in my second year of a Licence in Business Computing, specializing in E-Business at ESSECT in Tunis. My studies connect the technical foundations of software and information systems with the practical questions of digital business.',

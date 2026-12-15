@@ -26,7 +26,7 @@ export default function Hero() {
 
           <div className="mt-7 max-w-xl border-l border-fuchsia-300/50 pl-5">
             <p className="text-base font-medium leading-relaxed text-slate-200 sm:text-lg">
-              {profile.role} specializing in {profile.track}.
+              {profile.role} · {profile.track}.
             </p>
             <p className="mt-3 max-w-lg text-sm leading-7 text-slate-400 sm:text-base">
               {profile.intro}
@@ -70,12 +70,12 @@ export default function Hero() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#140a1d] via-transparent to-fuchsia-200/10" />
                 <div className="absolute left-5 top-5 flex items-center gap-2 rounded-full border border-white/20 bg-[#120b1c]/70 px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-fuchsia-100 backdrop-blur-md">
-                  <Sparkles size={13} className="text-lime-200" /> Personal signal
+                  <Sparkles size={13} className="text-lime-200" /> Professional profile
                 </div>
                 <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between">
                   <div>
                     <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-lime-200">Meriem / 2025—27</p>
-                    <p className="mt-1 text-xl font-semibold text-white">E-Business orbit</p>
+                    <p className="mt-1 text-xl font-semibold text-white">Business Computing / E-Business</p>
                   </div>
                   <span className="font-mono text-xs text-fuchsia-200">TN</span>
                 </div>
@@ -83,7 +83,7 @@ export default function Hero() {
 
               <div className="relative mt-3 flex items-center justify-between rounded-2xl border border-white/10 bg-white/[0.035] px-4 py-3">
                 <div>
-                  <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-slate-500">Core constellation</p>
+                  <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-slate-500">Professional focus</p>
                   <p className="mt-1 text-sm font-medium text-slate-100">Business × technology × data</p>
                 </div>
                 <div className="relative h-10 w-10 rounded-full border border-fuchsia-200/40">
@@ -94,7 +94,7 @@ export default function Hero() {
             </div>
 
             <div className="absolute -bottom-7 -left-7 hidden w-52 rounded-2xl border border-lime-200/20 bg-[#100d18]/90 p-4 shadow-xl backdrop-blur-lg sm:block">
-              <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-lime-200">Now exploring</p>
+              <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-lime-200">Areas of interest</p>
               <div className="mt-3 flex flex-wrap gap-2">
                 {['Data', 'AI', 'Digital innovation'].map((item) => (
                   <span key={item} className="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 text-[10px] text-slate-300">
